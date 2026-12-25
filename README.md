@@ -1,33 +1,34 @@
 <h1 align="center">Mohamed Medhat</h1>
 
-<p align="center">
-  <strong>Data Science Student · Faculty of Artificial Intelligence, Menoufia University</strong>
-</p>
+<p align="center"><strong>Data Science Student · Faculty of Artificial Intelligence, Menoufia University</strong></p>
 
-<p align="center">
-  Python · SQL · Machine Learning · Data Analytics
-</p>
+<p align="center">Python · SQL · Machine Learning · Data Analytics</p>
 
 ---
 
 ## About
 
-I'm a Level 4 Data Science student, expected to graduate in 2027. I use Python and SQL to explore data, build predictive models, and develop data-driven solutions. My projects span analytics, NLP, and computer vision.
+I'm a Level 4 Data Science student at Menoufia University, expected to graduate in 2027. I work with Python and SQL to explore data, build machine learning models, and create practical data-driven applications.
 
 ## Featured Projects
 
-### [FinWise AI](https://github.com/mohamedmedhat5/Financial-system)
-An AI-powered personal finance system featuring expense and salary prediction, financial recommendations, and interactive analytics.
-**Python · Flask · Scikit-learn · SQL · Dash**
-*Graduation project — DEPI*
+### [FinWise AI](https://github.com/mohamedmedhat5/FinWise-AI)
+A personal finance platform for tracking transactions, forecasting income and expenses, generating recommendations, and viewing interactive analytics.
+**Python · Flask · Scikit-learn · Dash · SQL**
+*DEPI graduation project*
 
-### [Research Data Library](https://github.com/mohamedmedhat5/research_library1)
-A platform for accessing official datasets from Saudi Statistics and the World Bank, with automated data collection and downloadable resources.
-**Python · Selenium · BeautifulSoup · Streamlit**
+### [Research Data Library](https://github.com/mohamedmedhat5/Research-Data-Library)
+A Streamlit catalogue for browsing and downloading public datasets from Saudi Statistics and the World Bank, with automated data collection.
+**Python · Streamlit · Selenium · BeautifulSoup**
 *Freelance project*
 
-### [Garbage Classification](https://github.com/mohamedmedhat5/Garbage-Classify)
-An academic image-classification project for waste categories using deep learning and transfer learning.
+### [Waste Classification CV](https://github.com/mohamedmedhat5/Waste-Classification-CV)
+A deep learning image-classification system for 12 waste categories, with preprocessing, evaluation, and a FastAPI inference interface.
+**PyTorch · MobileNetV2 · FastAPI · OpenCV**
+
+### [Smart-Eye Assistive Vision](https://github.com/mohamedmedhat5/Smart-Eye-Assistive-Vision)
+A team project exploring indoor obstacle detection for assistive navigation, with a YOLOv8 model, FastAPI backend, web interface, and voice feedback.
+**Python · YOLOv8 · FastAPI · PyTorch**
 
 ## Technical Toolkit
 
