@@ -35,5 +35,5 @@ A team project exploring indoor obstacle detection for assistive navigation, wit
 - **Data:** Python, SQL, Pandas, NumPy
 - **Machine Learning:** Scikit-learn, XGBoost, LightGBM, CatBoost
 - **Analytics:** Excel, Power BI, DAX, Matplotlib, Seaborn, Plotly, Dash
-- **AI:** PyTorch, TensorFlow, NLP, Computer Vision, Reinforcement Learning
+- **AI:** PyTorch, NLP, Computer Vision, Reinforcement Learning
 - **Tools:** Git, GitHub, Docker, Selenium, BeautifulSoup, PySpark, Hadoop, SQLite, MySQL
